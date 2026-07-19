@@ -1,0 +1,75 @@
+{
+  "version": "4.3.1",
+  "course": "STAT 102",
+  "chapter": "4.3",
+  "title": "الانحدار الخطي البسيط",
+  "mode": "internal_training_api",
+  "external_api": false,
+  "rules": {
+    "first_error": "diagnosis_and_hint_only",
+    "second_error": "review_each_part_then_full_solution",
+    "use_current_random_values": true,
+    "no_answers_in_placeholders": true,
+    "terminology": [
+      "بيرسون",
+      "التقدير",
+      "المتغير المستقل",
+      "المتغير التابع",
+      "معامل الانحدار",
+      "المقطع",
+      "معامل التحديد"
+    ],
+    "math_rendering": "local_mathjax_self_contained_no_remote_cdn"
+  },
+  "statistical_invariants": [
+    "b = r(S_y/S_x) عند S_x>0 و S_y>0",
+    "a = ybar - b*xbar",
+    "يمر مستقيم الانحدار بالنقطة (xbar,ybar)",
+    "إشارة b توافق إشارة r عندما يكون الانحرافان المعياريان موجبين",
+    "r^2 هو مربع معامل بيرسون وليس مربع الميل",
+    "عند ثبات Y يكون S_y=0 وr غير معرف، ويمكن أن يكون b=0 من الصيغة الكاملة",
+    "عند التحويلات الموجبة تتغير قيمة الميل حسب الوحدات ويبقى r وr^2 دون تغيير"
+  ],
+  "common_error_types": {
+    "swap_standard_deviations": {
+      "diagnosis": "تم عكس S_y وS_x في صيغة الميل.",
+      "hint": "في انحدار Y على X يكون انحراف Y في البسط وانحراف X في المقام."
+    },
+    "wrong_intercept_formula": {
+      "diagnosis": "تم تبديل المتوسطين أو إشارة الطرح في حساب المقطع.",
+      "hint": "ابدأ بـ ybar ثم اطرح b*xbar."
+    },
+    "r2_vs_b2": {
+      "diagnosis": "تم تربيع الميل بدل معامل بيرسون.",
+      "hint": "معامل التحديد هو r²."
+    },
+    "sum_squares_confusion": {
+      "diagnosis": "حدث خلط بين Σx² و(Σx)².",
+      "hint": "احسب كل منهما في خطوة مستقلة."
+    },
+    "axis_reversal": {
+      "diagnosis": "تم عكس المتغير المستقل والتابع أو المحورين.",
+      "hint": "X على المحور الأفقي وY على المحور الرأسي."
+    },
+    "early_rounding": {
+      "diagnosis": "التقريب المبكر غيّر الناتج النهائي.",
+      "hint": "احتفظ بالقيم غير المقربة حتى الخطوة الأخيرة."
+    },
+    "constant_y_case": {
+      "diagnosis": "استُخدمت صيغة تحتوي r رغم أن Y ثابتة.",
+      "hint": "افحص S_y ومقام بيرسون قبل اختيار الصيغة."
+    },
+    "unit_transform_error": {
+      "diagnosis": "تم تغيير الميل بطريقة لا توافق تحويل الوحدات.",
+      "hint": "تحويل X بالضرب في c يقسم الميل على c، وتحويل Y بالضرب في k يضرب المقطع والميل في k."
+    },
+    "slope_interpretation": {
+      "diagnosis": "تم تفسير الميل كقوة علاقة أو عكس المتغيرين.",
+      "hint": "الميل يصف تغير Y المقدرة لكل زيادة وحدة واحدة في X."
+    },
+    "r2_interpretation": {
+      "diagnosis": "تم تفسير r² كنسبة زيادة أو تم عكس المتغيرين.",
+      "hint": "فسّرها كنسبة تباين Y التي يمكن تفسيرها بواسطة X."
+    }
+  }
+}

@@ -1,0 +1,58 @@
+/* STAT102 4.3 — approved lesson extensions */
+:root{--ai43:#0c4a6e;--ai43b:#0369a1;--ai43soft:#e0f2fe;--ai43line:#cbd5e1}
+.plotChoice{display:block!important;padding:8px!important;overflow:hidden;min-height:220px}
+.plotChoice>input{position:absolute!important;opacity:0!important;pointer-events:none}
+.plotChoice:has(input:checked){border-color:#0284c7!important;box-shadow:0 0 0 3px rgba(2,132,199,.16)!important;background:#f0f9ff!important}
+.plotChoice.badField{border-color:#dc2626!important;background:#fff1f2!important}
+.plotChoice.goodField,.plotChoice.revealCorrect{border-color:#059669!important;background:#ecfdf5!important}
+.plot43-svg{width:100%;height:auto;display:block;direction:ltr}
+.plot43-bg{fill:#fff;stroke:#e2e8f0;stroke-width:1}
+.plot43-axis{stroke:#475569;stroke-width:1.5}
+.plot43-line{stroke:#0284c7;stroke-width:2.6}
+.plot43-point{fill:#0f172a;stroke:#fff;stroke-width:1.2}
+.plot43-label{font:700 13px Cairo,Arial,sans-serif;fill:#334155;text-anchor:middle}
+.mcqGroup:has(.plotChoice){display:grid!important;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px!important;width:100%}
+.mcqGroup:has(.plotChoice) .choice{margin:0!important}
+
+.assistant43-overlay{position:fixed;inset:0;z-index:99995;background:rgba(15,23,42,.46);backdrop-filter:blur(3px);display:none;align-items:stretch;justify-content:flex-start}
+.assistant43-overlay.show{display:flex}
+.assistant43-drawer{width:min(540px,94vw);height:100%;background:#f8fafc;box-shadow:18px 0 60px rgba(15,23,42,.28);display:flex;flex-direction:column;animation:assistant43In .25s ease both;direction:rtl}
+@keyframes assistant43In{from{transform:translateX(-35px);opacity:.55}to{transform:translateX(0);opacity:1}}
+.assistant43-head{background:linear-gradient(135deg,#0c4a6e,#0369a1,#0e7490);color:#fff;padding:16px 18px;display:flex;align-items:center;gap:12px;min-height:84px}
+.assistant43-logo{width:48px;height:48px;border-radius:14px;background:rgba(255,255,255,.16);border:1px solid rgba(255,255,255,.3);display:grid;place-items:center;flex:0 0 auto;overflow:hidden}
+.assistant43-logo img{width:42px;height:42px;object-fit:contain}
+.assistant43-titlewrap{min-width:0;flex:1}
+.assistant43-kicker{font-size:11px;letter-spacing:.14em;opacity:.82;font-weight:800}
+.assistant43-title{font-size:15px;font-weight:900;line-height:1.5;white-space:normal}
+.assistant43-close{border:1px solid rgba(255,255,255,.4);background:rgba(255,255,255,.14);color:#fff;border-radius:10px;padding:7px 10px;font:800 12px Cairo,sans-serif;cursor:pointer}
+.assistant43-actions{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;padding:12px;border-bottom:1px solid #e2e8f0;background:#fff}
+.assistant43-actions button{border:1px solid #cbd5e1;background:#fff;color:#0f172a;border-radius:11px;padding:10px 8px;font:800 12px Cairo,sans-serif;cursor:pointer;transition:.18s ease}
+.assistant43-actions button:hover,.assistant43-actions button.active{background:#e0f2fe;border-color:#0284c7;color:#0c4a6e;transform:translateY(-1px)}
+.assistant43-body{padding:14px 14px 28px;overflow:auto;flex:1;scroll-behavior:smooth}
+.assistant43-card{background:#fff;border:1px solid #e2e8f0;border-radius:15px;padding:14px 15px;margin-bottom:11px;box-shadow:0 4px 14px rgba(15,23,42,.05);opacity:0;transform:translateY(6px);animation:assistant43Card .26s ease forwards;overflow-wrap:anywhere;white-space:normal}
+@keyframes assistant43Card{to{opacity:1;transform:none}}
+.assistant43-card h4{margin:0 0 9px;color:#0c4a6e;font-size:14px}
+.assistant43-line{font-size:13.5px;line-height:1.95;color:#1e293b;margin:7px 0;overflow-wrap:anywhere;white-space:normal}
+.assistant43-line ul,.assistant43-line ol{margin:6px 0;padding-right:21px}
+.assistant43-line table{width:100%;max-width:100%;font-size:12px}
+.assistant43-line .ftable{overflow-wrap:anywhere}
+.assistant-subhead43{font-weight:900;color:#0c4a6e;margin:12px 0 5px;padding-bottom:5px;border-bottom:1px dashed #bae6fd}
+.assistant43-diagnosis{border-right:5px solid #d97706;background:#fffaf0}
+.assistant43-review{width:100%;border-collapse:collapse;margin-top:6px;font-size:12px}
+.assistant43-review th,.assistant43-review td{border:1px solid #e2e8f0;padding:7px 8px;text-align:right;vertical-align:top}
+.assistant43-review th{background:#f1f5f9;color:#0f172a}
+.assistant43-ok{color:#047857;font-weight:900}.assistant43-bad{color:#b91c1c;font-weight:900}
+.assistant43-note{padding:12px 13px;border-radius:12px;background:#fff7ed;border:1px solid #fed7aa;color:#9a3412;font-weight:800;line-height:1.8}
+body.assistant43-open{overflow:hidden}
+
+/* readable math and tables */
+.katex-display{overflow-x:auto;overflow-y:hidden;padding:3px 0}
+.ftable td,.ftable th{overflow-wrap:anywhere;white-space:normal}
+.part .label{line-height:1.8}
+.parts input::placeholder,.parts textarea::placeholder{color:#94a3b8;opacity:1}
+@media(max-width:720px){
+  .mcqGroup:has(.plotChoice){grid-template-columns:1fr}
+  .plotChoice{min-height:190px}
+  .assistant43-drawer{width:96vw}
+  .assistant43-actions{grid-template-columns:1fr 1fr}
+}
