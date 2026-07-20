@@ -1,33 +1,22 @@
 {
-  "version": "4.3.1",
+  "version": "1.0.0",
   "model": "logistic_regression_light",
-  "course": "STAT 102",
-  "chapter": "4.3",
-  "title": "تقدير احتمال الإتقان في الانحدار الخطي البسيط",
+  "chapter": "1",
   "features": [
     "difficulty",
     "attempts_count",
     "used_help",
     "time_spent_sec",
     "showed_solution",
-    "bkt_mastery",
-    "conceptual_error",
-    "computational_error",
-    "early_rounding",
-    "formula_mismatch"
+    "bkt_mastery"
   ],
   "weights": {
-    "bias": -0.28,
-    "difficulty": -0.38,
-    "attempts_count": -0.24,
-    "used_help": -0.18,
-    "time_spent_sec": 0.012,
-    "showed_solution": -0.46,
-    "bkt_mastery": 1.95,
-    "conceptual_error": -0.44,
-    "computational_error": -0.22,
-    "early_rounding": -0.16,
-    "formula_mismatch": -0.4
-  },
-  "interpretation": "القيم تقديرية داخلية لتخصيص التشخيص ولا تستبدل التحقق الرياضي المباشر من الإجابة."
+    "bias": -0.25,
+    "difficulty": -0.35,
+    "attempts_count": -0.2,
+    "used_help": -0.3,
+    "time_spent_sec": 0.02,
+    "showed_solution": -0.4,
+    "bkt_mastery": 1.8
+  }
 }

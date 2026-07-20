@@ -1,29 +1,20 @@
 {
-  "version": "4.3.1",
+  "version": "1.0.0",
   "model": "bkt",
-  "course": "STAT 102",
-  "chapter": "4.3",
-  "title": "الانحدار الخطي البسيط",
-  "prior_mastery": 0.32,
-  "learn_rate": 0.14,
-  "guess": 0.18,
-  "slip": 0.09,
+  "chapter": "1",
+  "prior_mastery": 0.35,
+  "learn_rate": 0.12,
+  "guess": 0.2,
+  "slip": 0.1,
   "skills": [
-    "مفاهيم الانحدار الخطي البسيط",
-    "خصائص الانحدار الخطي البسيط",
-    "مصطلحات الانحدار الخطي البسيط",
-    "الميل والمقطع ومعامل التحديد",
-    "صيغة المجاميع لمعامل الانحدار",
-    "تفسير معادلة انحدار جاهزة",
-    "الحالة الخاصة عند ثبات المتغير التابع",
-    "تطبيق متكامل من البيانات الخام",
-    "تكافؤ صيغتي معامل الانحدار",
-    "أثر تغيير وحدات القياس"
-  ],
-  "update_policy": {
-    "correct_first_attempt": "increase_mastery",
-    "correct_after_hint": "moderate_increase",
-    "second_wrong_attempt": "flag_for_targeted_review",
-    "solution_viewed": "do_not_count_as_independent_mastery"
-  }
+    "population_sample",
+    "parameter_statistic",
+    "census_sampling",
+    "sample_types",
+    "qualitative_quantitative",
+    "discrete_continuous",
+    "nominal_ordinal",
+    "interval_ratio",
+    "coding_numbers"
+  ]
 }
